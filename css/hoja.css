@@ -1,0 +1,376 @@
+@charset "UTF-8";
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-image: url(../imagenes/fondo.jpg);
+    background-repeat: repeat;
+}
+#contenedor {
+    width: 1900px;
+    height: 1200px;
+    background-color: #636363;
+    margin-left: auto;
+    margin-right: auto;
+    background-image: url(url);
+}
+#contenedor header {
+    width: 1900px;
+    height: 200px;
+    float: left;
+    background-image: url(../imagenes/header.jpg);
+    background-position: center center;
+}
+#logo   {
+    width: 300px;
+    height: 170px;
+    float: left;
+    text-align: center;
+    line-height: 170px;
+}
+#contenedor header nav {
+    width: 1900px;
+    height: 30px;
+    float: left;
+    background-image: url(../imagenes/nav.jpg);
+}
+header nav ul {
+    list-style-type: none;
+}
+header nav .espaciador {
+    width: 650px;
+    height: 30px;
+    float: left;
+}
+nav ul li {
+    width: 200px;
+    height: 30px;
+    float: left;
+    text-align: center;
+    line-height: 30px;
+}
+ul li a {
+    color: #FFFFFF;
+    font-family: "Californian FB";
+    text-decoration: none;
+    text-shadow: 0px 0px;
+}
+ul li a:hover  {
+    color: #e0bb11;
+    font-family: "Californian FB";
+    text-decoration: none;
+}
+#contenedor main {
+    width: 1700px;
+    height: 400px;
+    background-color: #F7DA63;
+    float: left;
+}
+#contenedor main article {
+    width: 1900px;
+    height: 800px;
+    float: left;
+    color: #FFFFFF;
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    background-image: url(../imagenes/article.jpg);
+    background-repeat: no-repeat;
+}
+.art_ind {
+}
+.contenedor_john   {
+    width: 1700px;
+    height: 800px;
+    flex-direction: column;
+    justify-content: space-around;
+    box-sizing: border-box;
+    background-image: url(../imagenes/fondojohny.jpg);
+}
+.contenedor_jack   {
+    width: 1700px;
+    height: 800px;
+    flex-direction: column;
+    justify-content: space-around;
+    box-sizing: border-box;
+    background-image: url(../imagenes/fondojack.jpg);
+}
+.imagen_john1 {
+    width: 369px;
+    height: 266.66px;
+    clear: none;
+}
+.imagen_john2 {
+    width: 369px;
+    height: 266.66px;
+    clear: left;
+    float: left;
+}
+.imagen_john3 {
+    width: 369px;
+    height: 266.66px;
+    clear: left;
+    float: left;
+}
+.imagen_jack1 {
+    width: 369px;
+    height: 266.66px;
+    clear: none;
+}
+.imagen_jack2 {
+    width: 369px;
+    height: 266.66px;
+    clear: left;
+    float: left;
+}
+.imagen_jack3 {
+    width: 369px;
+    height: 266.66px;
+    clear: left;
+    float: left;
+}
+.parr_jack1 {
+}
+.parr_jack1 .titulo1jack {
+    font-family: "Californian FB";
+    font-size: 50px;
+    color: #e0bb11;
+    font-weight: bold;
+    line-height: 130px;
+}
+.parr_jack1 .contenido1jack {
+    color: #e0bb11;
+    font-family: "Californian FB";
+    font-size: 30px;
+    clear: right;
+    text-align: left;
+    padding-left: 50px;
+    padding-right: 70px;
+    float: none;
+    font-weight: bold;
+    overflow-x: auto;
+}
+.parr_johny1 {
+}
+.parr_johny1 .titulo1john {
+    font-family: "Californian FB";
+    font-size: 50px;
+    color: #6B2A6F;
+    font-weight: bold;
+    line-height: 130px;
+}
+.parr_johny1 .contenido1john {
+    color: #6B2A6F;
+    font-family: "Californian FB";
+    font-size: 30px;
+    clear: right;
+    text-align: left;
+    padding-left: 50px;
+    padding-right: 70px;
+    float: none;
+    font-weight: bold;
+    overflow-x: auto;
+}
+.parr_jack2 {
+}
+.parr_jack2 .titulo2jack {
+    font-family: "Californian FB";
+    font-size: 50px;
+    color: #e0bb11;
+    font-weight: bold;
+    line-height: 130px;
+    padding-top: 58px;
+}
+.parr_jack2 .contenido2jack {
+    color: #e0bb11;
+    font-family: "Californian FB";
+    font-size: 30px;
+    clear: right;
+    text-align: left;
+    padding-left: 50px;
+    padding-right: 70px;
+    float: none;
+    font-weight: bold;
+    overflow-x: auto;
+}
+.parr_johny2 {
+}
+.parr_johny2 .titulo2john {
+    font-family: "Californian FB";
+    font-size: 50px;
+    color: #6B2A6F;
+    font-weight: bold;
+    line-height: 130px;
+    padding-top: 48px;
+}
+.parr_johny2 .contenido2john {
+    color: #6B2A6F;
+    font-family: "Californian FB";
+    font-size: 30px;
+    clear: right;
+    text-align: left;
+    padding-left: 50px;
+    padding-right: 70px;
+    float: none;
+    font-weight: bold;
+    overflow-x: auto;
+}
+.parr_jack3 {
+}
+.parr_jack3 .titulo3jack {
+    font-family: "Californian FB";
+    font-size: 50px;
+    color: #e0bb11;
+    font-weight: bold;
+    line-height: 130px;
+    padding-top: 103px;
+}
+.parr_jack3 .contenido3jack {
+    color: #e0bb11;
+    font-family: "Californian FB";
+    font-size: 30px;
+    clear: right;
+    text-align: left;
+    padding-left: 50px;
+    padding-right: 70px;
+    float: none;
+    font-weight: bold;
+    overflow-x: auto;
+}
+.parr_johny3 {
+}
+.parr_johny3 .titulo3john {
+    font-family: "Californian FB";
+    font-size: 50px;
+    color: #6B2A6F;
+    font-weight: bold;
+    line-height: 130px;
+    padding-top: 70px;
+}
+.parr_johny3 .contenido3john {
+    color: #6B2A6F;
+    font-family: "Californian FB";
+    font-size: 30px;
+    clear: right;
+    text-align: left;
+    padding-left: 50px;
+    padding-right: 70px;
+    float: none;
+    font-weight: bold;
+    overflow-x: auto;
+}
+
+
+
+.art_jack {
+    width: 1700px;
+    height: 266.66px;
+    background-image: url(../imagenes/jack1.jpg);
+}
+.art_jack1 {
+    width: 1700px;
+    height: 266.66px;
+    background-image: url(../imagenes/jack2.jpg);
+}
+.art_jack2 {
+    width: 1700px;
+    height: 266.66px;
+    background-image: url(../imagenes/jack3.jpg);
+}
+.art_john1 {
+    width: 1700px;
+    height: 800px;
+    background-color: #ABFFBD;
+}
+
+
+
+
+
+.m20 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#contenedor aside {
+    width: 200px;
+    height: 800px;
+    background-color: #FF9224;
+    float: left;
+}
+#contenedor section {
+    float: left;
+}
+.sec_ind {
+    width: 1700px;
+    height: 400px;
+}
+.sec_jack   {
+    width: 1500px;
+    height: 800px;
+    background-image: url(../imagenes/fondo2.jpg);
+    background-repeat: no-repeat;
+}
+
+
+
+.sec_john {
+}
+
+#contenedor2  {
+    float: left;
+    width: 1700px;
+    height: 800px;
+    background-image: url(url);
+}
+#contenedor aside {
+    width: 200px;
+    height: 800px;
+}
+.asi_jack {
+    background-image: url(../imagenes/aside.jpg);
+}
+.asi_john {
+    background-image: url(../imagenes/aside2.jpg);
+}
+
+
+
+#contenedor footer {
+    width: 1900px;
+    height: 200px;
+    background-image: url(../imagenes/footer.jpg);
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    color: #FFFFFF;
+    font-family: "Californian FB";
+    text-align: left;
+    float: left;
+    font-size: 35px;
+}
+
+#contenedor footer .espaciador_footer {
+    width: 950px;
+    height: 200px;
+    float: right;
+    background-color: #BDBDBD;
+}
+#contenedor footer ul {
+    list-style-image: none;
+    list-style-type: none;
+    padding-right: 20px;
+    padding-left: 20px;
+    text-align: right;
+}
+footer ul li {
+     color: #FFFFFF;
+    font-family: "Californian FB";
+    text-decoration: none;
+    text-shadow: 0px 0px;
+}
